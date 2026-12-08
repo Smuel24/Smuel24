@@ -1,22 +1,22 @@
-# Hola, soy Samuel Molina 👋
+# Hi, I'm Samuel Molina 👋
 
-**Data Engineer & AI Developer | Python · Ingeniería de datos · IA generativa**
-🎓 Ingeniería de Sistemas – EAFIT · 📍 Medellín, Colombia
+**Data Engineer & AI Developer | Python · Data Engineering · Generative AI**
+🎓 Systems Engineering – EAFIT University · 📍 Medellín, Colombia
 
-Construyo soluciones de datos e inteligencia artificial con **Python**: pipelines y flujos de datos en la nube, procesos ETL y aplicaciones de IA generativa que se integran a los procesos de las empresas.
+I build data and AI solutions with **Python**: cloud data pipelines, ETL processes and generative AI applications that integrate into real business processes.
 
-### 🛠️ En qué me enfoco
-- 🐍 **Python** como lenguaje principal: lógica de negocio, APIs e integración de sistemas
-- 🏗️ **Data Engineering**: procesos ETL, pipelines de datos, Data Warehouse y procesamiento con Spark
-- ☁️ **Nube**: Microsoft Azure y AWS (Lambda, S3)
-- 🤖 **IA generativa**: integración de modelos de lenguaje (OpenAI, Claude, Gemini) por API, asistentes y agentes de IA
-- ⚙️ **Automatización** de procesos con Python, Power Automate y Make
+### 🛠️ What I focus on
+- 🐍 **Python** as my main language: business logic, APIs and systems integration
+- 🏗️ **Data Engineering**: ETL processes, data pipelines, Data Warehousing and Spark
+- ☁️ **Cloud**: Microsoft Azure and AWS (Lambda, S3)
+- 🤖 **Generative AI**: LLM integration via API (OpenAI, Claude, Gemini), AI assistants and agents
+- ⚙️ **Process automation** with Python, Power Automate and Make
 
-### 💼 Experiencia
-- **TirionConsulting** — Ingeniero de Inteligencia Artificial *(2026 – actualidad)*: plataforma de datos con Python, Azure y SQL Server; IA generativa aplicada a atención al cliente.
-- **XpertGroup – Grupo Nutresa** — Desarrollador de Automatizaciones en Python *(2025 – 2026)*: automatización de reportes y seguimiento de cartera del equipo comercial.
+### 💼 Experience
+- **TirionConsulting** — AI Engineer *(2026 – present)*: data platform built with Python, Azure and SQL Server; generative AI applied to customer service.
+- **XpertGroup – Grupo Nutresa** — Python Automation Developer *(2025 – 2026)*: automated reporting and customer portfolio tracking for the sales team.
 
-### 🧰 Tecnologías
+### 🧰 Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
@@ -28,5 +28,6 @@ Construyo soluciones de datos e inteligencia artificial con **Python**: pipeline
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### 📫 Contacto
+### 📫 Contact
 - ✉️ samumoe2401@gmail.com
+- 💼 [LinkedIn](YOUR_LINKEDIN_URL)
